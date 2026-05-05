@@ -1,0 +1,11 @@
+venue_id,venue_name,city,venue_type,capacity
+V001,Kim-Holmes Studio,Guelph,Restaurant,1500
+V002,Wright Inc Arena,Waterloo,Conference Hall,250
+V003,Smith-Spencer Centre,Guelph,Restaurant,1000
+V004,"Robinson, Jones and Welch Centre",Guelph,Outdoor Space,1500
+V005,Jones Inc Studio,Toronto,Outdoor Space,250
+V006,Jones-Young Lounge,Waterloo,Club,600
+V007,"Washington, Ryan and Cummings Centre",London,Outdoor Space,1500
+V008,"Johnston, Sanchez and Kennedy Centre",Brampton,Theatre,150
+V009,Lee-Davis Centre,Toronto,Conference Hall,100
+V010,Gomez-Jenkins Hall,Hamilton,Conference Hall,1500

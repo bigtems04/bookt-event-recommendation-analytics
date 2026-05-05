@@ -1,0 +1,101 @@
+user_id,name,city,age_group,preferred_category,budget_min,budget_max,signup_date,clicked,ignored,purchased,saved,shared,viewed,total_spent,total_tickets_bought,transaction_count,top_interest_category,category_interactions,engagement_score,user_segment
+U001,Danielle,Waterloo,35-44,Comedy,10,40,2025-11-06,2,0,1,0,1,3,112.0,1.0,1.0,Comedy,4,23,Budget Seeker
+U002,Judith,Waterloo,18-24,Food,15,65,2025-12-19,1,0,0,0,0,2,0.0,0.0,0.0,Culture,2,5,General User
+U003,Jeffrey,Hamilton,45+,Music,30,60,2026-03-25,0,0,0,1,0,1,0.0,0.0,0.0,Comedy,2,6,Budget Seeker
+U004,Curtis,Mississauga,25-34,Business,10,40,2026-03-25,1,2,0,3,0,3,0.0,0.0,0.0,Culture,4,21,Interested but Not Buying
+U005,Patricia,Hamilton,25-34,Food,30,60,2025-11-18,1,1,0,0,0,1,0.0,0.0,0.0,Food,2,4,Budget Seeker
+U006,Brittany,Mississauga,45+,Business,30,130,2025-11-08,3,0,0,2,0,1,0.0,0.0,0.0,Comedy,2,20,Interested but Not Buying
+U007,Anthony,London,25-34,Food,20,50,2025-12-14,1,0,1,0,0,1,40.0,1.0,1.0,Comedy,1,14,Budget Seeker
+U008,Jesse,Brampton,25-34,Comedy,25,95,2026-02-26,1,0,1,1,0,2,100.0,2.0,1.0,Food,4,20,General User
+U009,Anthony,Toronto,45+,Music,20,50,2025-12-10,2,1,1,1,0,1,50.0,1.0,1.0,Sports,2,22,Budget Seeker
+U010,Jennifer,Hamilton,35-44,Culture,20,90,2026-03-18,0,1,0,0,0,1,0.0,0.0,0.0,Comedy,1,1,General User
+U011,Amy,Hamilton,18-24,Nightlife,10,110,2025-12-14,1,1,2,2,0,1,160.0,4.0,2.0,Business,2,34,Repeat Buyer
+U012,Shane,London,35-44,Business,10,80,2025-12-26,1,0,0,0,0,2,0.0,0.0,0.0,Comedy,2,5,General User
+U013,Lisa,Toronto,25-34,Culture,15,45,2025-11-03,0,2,0,1,0,0,0.0,0.0,0.0,Business,1,5,Budget Seeker
+U014,Katherine,London,25-34,Culture,20,50,2025-12-03,1,2,0,0,0,1,0.0,0.0,0.0,Business,1,4,Budget Seeker
+U015,Helen,Brampton,45+,Food,10,110,2026-01-07,2,0,1,2,0,4,224.0,2.0,1.0,Food,4,30,High Spender
+U016,Joshua,Brampton,35-44,Comedy,20,70,2025-12-13,1,0,0,0,0,0,0.0,0.0,0.0,Nightlife,1,3,General User
+U017,Susan,Hamilton,25-34,Business,20,50,2026-01-06,0,0,1,1,0,2,100.0,1.0,1.0,Comedy,1,17,Budget Seeker
+U018,Curtis,Guelph,45+,Sports,15,65,2026-01-14,1,0,0,0,0,2,0.0,0.0,0.0,Food,2,5,General User
+U019,Colin,Waterloo,35-44,Culture,30,80,2026-04-15,1,0,2,3,0,0,380.0,3.0,2.0,Culture,3,38,High Spender
+U020,Maurice,London,18-24,Culture,10,60,2025-12-23,0,0,2,1,0,2,380.0,3.0,2.0,Business,2,27,High Spender
+U021,Lindsay,Brampton,18-24,Comedy,20,120,2026-03-23,1,0,0,1,0,2,0.0,0.0,0.0,Business,1,10,General User
+U022,Stephen,Mississauga,45+,Nightlife,30,100,2025-11-26,1,1,1,0,0,0,360.0,3.0,1.0,Business,1,13,High Spender
+U023,Teresa,Brampton,25-34,Comedy,25,75,2026-01-14,3,1,0,1,0,4,0.0,0.0,0.0,Nightlife,4,18,General User
+U024,Christian,Waterloo,45+,Business,30,100,2025-12-28,2,1,0,2,0,2,0.0,0.0,0.0,Culture,2,18,Interested but Not Buying
+U025,Maria,Mississauga,25-34,Business,25,95,2026-03-02,1,0,0,1,0,2,0.0,0.0,0.0,Nightlife,2,10,General User
+U026,Nicole,London,18-24,Culture,25,55,2026-01-11,2,0,2,1,0,1,550.0,5.0,2.0,Culture,2,32,High Spender
+U027,Barbara,Waterloo,25-34,Culture,10,60,2026-03-18,3,0,0,2,1,4,0.0,0.0,0.0,Culture,4,27,Interested but Not Buying
+U028,Chad,Guelph,45+,Business,25,55,2026-03-10,2,1,0,1,0,1,0.0,0.0,0.0,Comedy,2,12,Budget Seeker
+U029,Jeremy,Hamilton,18-24,Food,25,95,2025-12-28,0,0,2,0,0,0,210.0,5.0,2.0,Music,1,20,High Spender
+U030,Tracie,London,35-44,Music,10,80,2026-04-17,1,0,0,0,0,1,0.0,0.0,0.0,Culture,1,4,Social Event Lover
+U031,Jesse,Mississauga,45+,Music,20,120,2025-11-21,0,2,0,0,0,2,0.0,0.0,0.0,Business,1,2,Social Event Lover
+U032,Norman,Hamilton,18-24,Culture,20,70,2026-01-29,3,0,1,1,0,1,50.0,1.0,1.0,Comedy,2,25,General User
+U033,Cynthia,Mississauga,35-44,Culture,20,70,2026-01-11,0,0,0,2,0,4,0.0,0.0,0.0,Culture,3,14,Interested but Not Buying
+U034,Francisco,Hamilton,35-44,Nightlife,15,45,2026-01-09,0,0,1,1,1,2,100.0,2.0,1.0,Business,1,21,Budget Seeker
+U035,Jason,Brampton,35-44,Comedy,10,40,2025-12-23,3,0,1,3,1,0,84.0,1.0,1.0,Nightlife,3,38,Budget Seeker
+U036,Jacqueline,Hamilton,18-24,Music,10,60,2026-03-14,3,0,1,0,3,1,56.0,1.0,1.0,Nightlife,3,32,Budget Seeker
+U037,Deborah,London,25-34,Comedy,25,55,2026-02-28,0,1,0,1,0,3,0.0,0.0,0.0,Food,2,8,Budget Seeker
+U038,Cynthia,Brampton,45+,Comedy,25,75,2026-02-13,1,1,1,1,0,1,160.0,2.0,1.0,Nightlife,2,19,General User
+U039,Jessica,Waterloo,35-44,Nightlife,30,80,2025-12-03,0,0,0,1,1,1,0.0,0.0,0.0,Comedy,1,10,Social Event Lover
+U040,Steven,Hamilton,45+,Music,20,120,2025-12-24,4,0,1,2,0,2,50.0,2.0,1.0,Music,3,34,Social Event Lover
+U041,Veronica,Toronto,35-44,Music,15,65,2026-03-06,1,0,1,1,0,1,180.0,3.0,1.0,Nightlife,3,19,Social Event Lover
+U042,Hailey,Hamilton,25-34,Music,30,80,2025-12-14,1,0,0,1,1,2,0.0,0.0,0.0,Nightlife,2,14,Social Event Lover
+U043,Gabrielle,Mississauga,18-24,Music,10,40,2026-04-14,2,0,0,0,0,1,0.0,0.0,0.0,Nightlife,2,7,Budget Seeker
+U044,Kayla,Hamilton,25-34,Sports,20,50,2025-11-12,0,1,1,0,1,2,200.0,2.0,1.0,Business,1,16,High Spender
+U045,Jeremy,Hamilton,25-34,Food,25,75,2025-11-08,2,0,0,0,0,1,0.0,0.0,0.0,Nightlife,2,7,General User
+U046,Linda,Mississauga,45+,Culture,30,130,2026-01-18,0,1,1,1,0,1,50.0,1.0,1.0,Comedy,1,16,General User
+U047,Joseph,Toronto,18-24,Food,25,75,2025-12-12,2,1,1,1,1,1,100.0,1.0,1.0,Nightlife,4,26,General User
+U048,Robin,Guelph,45+,Nightlife,25,95,2026-02-20,0,0,0,1,1,4,0.0,0.0,0.0,Nightlife,3,13,Social Event Lover
+U049,Nancy,Toronto,45+,Food,10,40,2026-01-02,1,1,2,3,0,0,45.0,2.0,2.0,Music,2,38,Repeat Buyer
+U050,Jason,Mississauga,25-34,Comedy,20,50,2026-02-06,1,0,0,2,1,0,0.0,0.0,0.0,Business,1,17,Interested but Not Buying
+U051,Randall,Mississauga,45+,Comedy,30,130,2026-04-28,0,1,0,2,0,5,0.0,0.0,0.0,Business,2,15,Interested but Not Buying
+U052,Dawn,Mississauga,18-24,Nightlife,20,120,2025-11-29,0,2,1,0,0,1,10.0,1.0,1.0,Food,2,11,Social Event Lover
+U053,Joseph,Toronto,18-24,Music,30,60,2025-12-19,1,0,0,0,0,1,0.0,0.0,0.0,Food,1,4,Budget Seeker
+U054,Julie,Guelph,45+,Nightlife,15,65,2026-02-14,1,0,1,2,0,0,20.0,1.0,1.0,Nightlife,3,23,Social Event Lover
+U055,Jose,Toronto,25-34,Nightlife,15,115,2026-02-23,1,1,0,0,0,1,0.0,0.0,0.0,Comedy,1,4,Social Event Lover
+U056,Ross,Brampton,45+,Sports,10,110,2026-02-23,2,0,1,1,0,3,224.0,2.0,1.0,Food,2,24,High Spender
+U057,Reginald,Mississauga,25-34,Sports,25,125,2025-12-14,0,0,1,0,0,4,30.0,2.0,1.0,Food,2,14,General User
+U058,Wendy,Hamilton,18-24,Food,15,45,2025-11-28,1,0,0,1,0,2,0.0,0.0,0.0,Nightlife,2,10,Budget Seeker
+U059,William,Toronto,45+,Business,20,50,2025-11-19,2,1,0,2,0,2,0.0,0.0,0.0,Business,2,18,Interested but Not Buying
+U060,Katelyn,Toronto,18-24,Culture,30,80,2026-04-18,2,0,0,1,0,3,0.0,0.0,0.0,Nightlife,2,14,General User
+U061,Daniel,Hamilton,18-24,Food,15,45,2026-03-03,2,0,0,0,0,3,0.0,0.0,0.0,Business,1,9,Budget Seeker
+U062,Ernest,Toronto,25-34,Business,15,115,2026-03-14,2,1,0,1,0,3,0.0,0.0,0.0,Nightlife,2,14,General User
+U063,Robert,Hamilton,18-24,Nightlife,30,60,2025-11-14,1,0,0,2,2,0,0.0,0.0,0.0,Nightlife,3,21,Interested but Not Buying
+U064,Paul,Brampton,25-34,Food,30,100,2026-02-25,1,1,0,0,0,2,0.0,0.0,0.0,Business,1,5,General User
+U065,Wendy,Brampton,45+,Comedy,20,70,2026-02-12,0,0,1,0,1,0,60.0,2.0,1.0,Nightlife,2,14,General User
+U066,John,Brampton,18-24,Music,20,120,2026-02-17,2,0,1,0,0,2,28.0,2.0,1.0,Culture,2,18,Social Event Lover
+U067,Michelle,Toronto,25-34,Business,25,55,2025-11-04,2,1,0,1,1,2,0.0,0.0,0.0,Food,3,17,Budget Seeker
+U068,Erin,Brampton,18-24,Comedy,20,70,2025-11-24,2,0,0,2,0,2,0.0,0.0,0.0,Business,2,18,Interested but Not Buying
+U069,Erin,Mississauga,45+,Culture,20,90,2026-02-14,1,0,0,1,0,4,0.0,0.0,0.0,Culture,2,12,General User
+U070,Karen,Hamilton,18-24,Food,30,100,2026-03-31,1,0,2,0,1,2,105.0,4.0,2.0,Food,2,29,Repeat Buyer
+U071,Danielle,Waterloo,18-24,Comedy,30,100,2025-11-23,2,0,0,0,0,2,0.0,0.0,0.0,Nightlife,2,8,General User
+U072,Kelly,Toronto,25-34,Sports,20,50,2025-12-02,1,2,0,1,0,2,0.0,0.0,0.0,Comedy,2,10,Budget Seeker
+U073,Shawn,Waterloo,35-44,Comedy,20,70,2026-03-22,0,1,2,2,0,7,150.0,4.0,2.0,Nightlife,5,37,Repeat Buyer
+U074,Nancy,Brampton,18-24,Music,20,120,2025-12-23,2,1,2,1,0,2,190.0,3.0,2.0,Business,3,33,Repeat Buyer
+U075,Teresa,Toronto,18-24,Sports,25,95,2026-03-29,1,1,0,1,0,2,0.0,0.0,0.0,Nightlife,2,10,General User
+U076,Guy,Mississauga,45+,Business,15,85,2026-04-28,0,1,0,0,0,1,0.0,0.0,0.0,Music,1,1,General User
+U077,Daniel,Toronto,18-24,Food,25,55,2026-03-03,0,0,0,2,0,1,0.0,0.0,0.0,Culture,1,11,Interested but Not Buying
+U078,Kenneth,London,35-44,Business,15,45,2026-03-06,0,1,1,1,0,2,42.0,2.0,1.0,Business,1,17,Budget Seeker
+U079,William,Guelph,25-34,Music,30,80,2025-12-10,0,0,0,0,0,1,0.0,0.0,0.0,Business,1,1,Social Event Lover
+U080,Eric,London,18-24,Sports,20,90,2026-03-30,2,3,1,1,1,0,140.0,2.0,1.0,Comedy,2,25,General User
+U081,Evan,Waterloo,18-24,Sports,15,65,2026-04-02,0,0,0,0,0,1,0.0,0.0,0.0,Sports,1,1,General User
+U082,Sandra,Hamilton,25-34,Comedy,30,130,2026-04-29,1,0,1,1,0,1,50.0,2.0,1.0,Sports,2,19,General User
+U083,Aaron,Guelph,18-24,Comedy,15,65,2026-01-03,0,0,2,1,0,0,120.0,2.0,2.0,Food,1,25,Repeat Buyer
+U084,Tracy,London,25-34,Sports,20,120,2025-11-23,0,0,0,2,0,3,0.0,0.0,0.0,Food,2,13,Interested but Not Buying
+U085,Sarah,Guelph,18-24,Culture,15,45,2026-04-21,1,1,0,0,0,3,0.0,0.0,0.0,Business,1,6,Budget Seeker
+U086,Tricia,Mississauga,45+,Sports,25,75,2026-04-07,2,0,0,0,0,0,0.0,0.0,0.0,Comedy,1,6,General User
+U087,Kyle,Mississauga,18-24,Food,20,70,2025-11-13,1,0,2,1,0,1,345.0,5.0,2.0,Comedy,1,29,High Spender
+U088,John,Brampton,35-44,Culture,15,115,2026-02-20,1,0,0,0,0,5,0.0,0.0,0.0,Culture,2,8,General User
+U089,Stacey,Brampton,45+,Food,10,80,2025-11-18,2,0,2,0,0,2,49.0,2.0,2.0,Nightlife,2,28,Repeat Buyer
+U090,Jessica,Toronto,18-24,Sports,30,100,2026-04-09,2,0,1,0,0,3,35.0,1.0,1.0,Sports,3,19,General User
+U091,Chad,Toronto,18-24,Business,15,85,2026-03-29,1,0,0,0,0,1,0.0,0.0,0.0,Business,1,4,General User
+U092,Amanda,Waterloo,35-44,Nightlife,25,95,2025-11-26,2,1,1,0,0,4,420.0,3.0,1.0,Culture,3,20,High Spender
+U093,David,Guelph,25-34,Sports,30,60,2026-02-02,1,0,0,0,0,1,0.0,0.0,0.0,Business,1,4,Budget Seeker
+U094,Stacey,Toronto,25-34,Sports,10,110,2025-12-04,2,0,0,0,0,1,0.0,0.0,0.0,Culture,1,7,General User
+U095,Joseph,Waterloo,35-44,Business,25,55,2026-04-20,1,0,2,1,3,1,260.0,3.0,2.0,Business,3,41,High Spender
+U096,Catherine,Waterloo,35-44,Business,20,50,2025-12-13,1,0,1,2,0,3,35.0,1.0,1.0,Nightlife,3,26,Budget Seeker
+U097,Sarah,Brampton,45+,Food,20,120,2026-03-28,3,0,0,0,1,3,0.0,0.0,0.0,Nightlife,4,16,General User
+U098,Jessica,Mississauga,45+,Food,20,70,2025-12-11,1,0,0,2,0,2,0.0,0.0,0.0,Culture,2,15,Interested but Not Buying
+U099,Jennifer,Hamilton,35-44,Nightlife,25,75,2026-01-18,1,0,0,0,0,1,0.0,0.0,0.0,Music,1,4,Social Event Lover
+U100,Wanda,Brampton,35-44,Comedy,30,60,2026-03-08,1,0,2,1,0,2,70.0,2.0,2.0,Culture,2,30,Repeat Buyer

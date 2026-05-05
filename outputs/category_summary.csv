@@ -1,0 +1,8 @@
+category,total_events,total_revenue,total_tickets_sold,avg_conversion_rate,total_engagements
+Food,7,1591.0,26.0,91.43,31
+Business,6,1452.0,11.0,35.83,25
+Culture,9,963.0,14.0,34.07,39
+Nightlife,12,566.0,12.0,33.89,64
+Sports,6,557.0,18.0,26.19,29
+Comedy,7,550.0,6.0,19.64,25
+Music,3,445.0,8.0,75.0,11

@@ -1,0 +1,51 @@
+event_id,event_name,category,city,venue_id,event_date,price,fast_pass_available,total_capacity
+E001,Friday Night Social,Nightlife,Hamilton,V010,2026-07-27,120,No,1500
+E002,Friday Night Social,Nightlife,Hamilton,V010,2026-07-14,50,Yes,1500
+E003,Taste of the City,Food,Guelph,V004,2026-05-10,10,No,1500
+E004,Open Mic Comedy,Comedy,Toronto,V005,2026-07-09,20,Yes,250
+E005,Startup Mixer,Business,London,V007,2026-07-07,25,No,1500
+E006,Standup Saturday,Comedy,Toronto,V005,2026-07-06,60,No,250
+E007,Career Growth Night,Business,London,V007,2026-05-14,80,No,1500
+E008,Open Mic Comedy,Comedy,Toronto,V005,2026-05-10,60,No,250
+E009,Art and Fashion Show,Culture,Guelph,V001,2026-06-13,25,No,1500
+E010,Wine and Dine,Food,Toronto,V005,2026-07-14,25,No,250
+E011,R&B Live,Music,London,V007,2026-06-06,30,No,1500
+E012,Basketball Watch Party,Sports,London,V007,2026-07-21,40,Yes,1500
+E013,Open Mic Comedy,Comedy,Toronto,V009,2026-07-27,25,Yes,100
+E014,Taste of the City,Food,Toronto,V009,2026-05-15,25,No,100
+E015,Silent Disco,Nightlife,Guelph,V003,2026-05-29,40,No,1000
+E016,Summer Music Fest,Music,Guelph,V004,2026-05-23,25,No,1500
+E017,African Culture Night,Culture,Guelph,V003,2026-05-23,100,No,1000
+E018,VIP Club Night,Nightlife,Guelph,V004,2026-06-26,10,No,1500
+E019,Poetry Evening,Culture,Guelph,V001,2026-06-17,50,Yes,1500
+E020,VIP Club Night,Nightlife,Hamilton,V010,2026-05-18,25,No,1500
+E021,Silent Disco,Nightlife,London,V007,2026-06-14,10,No,1500
+E022,Jollof Festival,Food,Hamilton,V010,2026-05-22,120,Yes,1500
+E023,Caribbean Festival,Culture,London,V007,2026-06-01,60,Yes,1500
+E024,Glow Party,Nightlife,Guelph,V004,2026-06-18,100,Yes,1500
+E025,Food Truck Fest,Food,London,V007,2026-05-29,50,No,1500
+E026,Standup Saturday,Comedy,Toronto,V005,2026-07-28,10,No,250
+E027,Fitness Challenge,Sports,Guelph,V004,2026-05-12,25,No,1500
+E028,Boxing Screening,Sports,Toronto,V009,2026-06-17,50,No,100
+E029,Fitness Challenge,Sports,Toronto,V009,2026-07-22,15,Yes,100
+E030,Taste of the City,Food,Brampton,V008,2026-07-27,80,No,150
+E031,Laugh Out Loud,Comedy,Waterloo,V006,2026-07-27,120,Yes,600
+E032,Caribbean Festival,Culture,Brampton,V008,2026-06-27,10,Yes,150
+E033,Caribbean Festival,Culture,Guelph,V003,2026-05-14,10,Yes,1000
+E034,Laugh Out Loud,Comedy,Guelph,V001,2026-05-09,60,Yes,1500
+E035,VIP Club Night,Nightlife,Guelph,V003,2026-07-07,30,Yes,1000
+E036,Startup Mixer,Business,London,V007,2026-06-26,100,Yes,1500
+E037,Basketball Watch Party,Sports,Waterloo,V006,2026-07-25,15,No,600
+E038,Career Growth Night,Business,Waterloo,V006,2026-05-06,120,No,600
+E039,Taste of the City,Food,Guelph,V001,2026-05-14,25,Yes,1500
+E040,Gospel Live,Music,Toronto,V005,2026-07-17,30,Yes,250
+E041,African Culture Night,Culture,Guelph,V003,2026-07-26,100,No,1000
+E042,Entrepreneurship Summit,Business,Toronto,V009,2026-05-27,50,Yes,100
+E043,Entrepreneurship Summit,Business,Guelph,V003,2026-05-21,120,Yes,1000
+E044,Poetry Evening,Culture,Brampton,V008,2026-06-13,50,Yes,150
+E045,Silent Disco,Nightlife,Waterloo,V006,2026-06-21,40,Yes,600
+E046,VIP Club Night,Nightlife,Toronto,V009,2026-06-20,20,No,100
+E047,VIP Club Night,Nightlife,Toronto,V005,2026-05-25,50,No,250
+E048,African Culture Night,Culture,Guelph,V004,2026-07-27,25,No,1500
+E049,Silent Disco,Nightlife,Guelph,V003,2026-06-12,25,No,1000
+E050,Fitness Challenge,Sports,Guelph,V003,2026-07-31,10,No,1000
